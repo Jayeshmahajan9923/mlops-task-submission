@@ -1,0 +1,7 @@
+2026-06-08 18:03:47,868 INFO Job start
+2026-06-08 18:03:47,868 INFO Config loaded and validated: seed=42 window=5 version=v1
+2026-06-08 18:03:47,896 INFO Rows loaded: 10000
+2026-06-08 18:03:47,896 INFO Computing rolling mean with window=5
+2026-06-08 18:03:47,904 INFO Generating binary signal from close vs rolling mean
+2026-06-08 18:03:47,907 INFO Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 42, 'seed': 42, 'status': 'success'}
+2026-06-08 18:03:47,907 INFO Job end status=success
